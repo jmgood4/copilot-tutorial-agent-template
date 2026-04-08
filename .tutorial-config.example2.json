@@ -1,0 +1,53 @@
+{
+  "projectName": "Example React Dashboard",
+  "description": "A real-time data visualization dashboard built with React 18 and Redux for state management. Features interactive charts, live data updates, and user authentication.",
+  "generatedAt": "2026-04-07T15:25:00Z",
+  "projectUrl": "https://github.com/example-user/example-react-dashboard",
+  "technologies": {
+    "languages": ["JavaScript", "TypeScript"],
+    "frameworks": ["React 18", "Redux", "React Router"],
+    "tools": ["Jest", "ESLint", "Webpack", "Babel"]
+  },
+  "targetAudience": "Intermediate developers",
+  "documentationStyle": "Mixed",
+  "codeStyle": {
+    "indentation": "2 spaces",
+    "semicolons": true,
+    "quotes": "double",
+    "namingConvention": "camelCase",
+    "lineLength": 100,
+    "additionalNotes": "Uses Prettier for code formatting. Component names use PascalCase, hooks use camelCase with 'use' prefix."
+  },
+  "projectStructure": {
+    "sourceDirectory": "src/",
+    "testsDirectory": "src/__tests__/",
+    "examplesDirectory": "examples/",
+    "tutorialsDirectory": "docs/tutorials/",
+    "docsDirectory": "docs/",
+    "additionalDirectories": {
+      "src/components/": "React components",
+      "src/redux/": "Redux store, slices, and middleware",
+      "src/hooks/": "Custom React hooks",
+      "src/utils/": "Utility functions and helpers"
+    }
+  },
+  "keyPatterns": [
+    "React hooks (useState, useEffect, useContext, custom hooks)",
+    "Redux for state management",
+    "Redux middleware for side effects",
+    "Component composition patterns",
+    "Higher-order components (if used)",
+    "Error boundary pattern"
+  ],
+  "desiredTopics": [
+    "Custom React hooks best practices",
+    "Redux state management patterns",
+    "Async operations with Redux middleware",
+    "Component composition and reusability",
+    "Performance optimization (memoization, lazy loading)",
+    "Testing React components with Jest"
+  ],
+  "learningLevels": ["Intermediate", "Advanced"],
+  "templateSource": "https://github.com/your-org/copilot-tutorial-agent-template",
+  "customNotes": "Project emphasizes functional components and hooks. No class components. Team is learning Redux middleware, so tutorials on thunk and saga patterns would be valuable."
+}

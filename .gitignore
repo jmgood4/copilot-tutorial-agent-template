@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Build outputs
+dist/
+build/
+out/
+*.o
+*.a
+*.so
+
+# IDE and Editor files
+.vscode/settings.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Generated tutorial configuration
+# Note: Keep .tutorial-config.json to track customization, but ignore generated agent files during development
+.tutorial-config.json.bak
+.github/agents/tutorial-generator-custom.agent.md.bak
+.github/instructions/tutorials-formatting-custom.instructions.md.bak
+
+# Temp files
+*.tmp
+*.log
+.temp/
+temp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Tutorial generation artifacts (optional - uncomment if generating many test tutorials)
+# tutorials/generated-*
+# tutorials/**/test-*.md
+
+# Project-specific (add your own)
+.project-secrets/

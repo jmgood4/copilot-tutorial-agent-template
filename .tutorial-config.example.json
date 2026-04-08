@@ -1,0 +1,48 @@
+{
+  "projectName": "Example Godot Game Project",
+  "description": "A 2D roguelike game built with Godot 4.0 engine using GDScript. Features real-time combat, procedural dungeons, and an inventory system.",
+  "generatedAt": "2026-04-07T15:30:00Z",
+  "projectUrl": "https://github.com/example-user/example-godot-game",
+  "technologies": {
+    "languages": ["GDScript"],
+    "frameworks": ["Godot 4.0"],
+    "tools": ["GDScript Debugger", "Godot Scene Editor"]
+  },
+  "targetAudience": "Intermediate developers",
+  "documentationStyle": "Practical examples focused",
+  "codeStyle": {
+    "indentation": "2 spaces",
+    "semicolons": false,
+    "namingConvention": "snake_case",
+    "additionalNotes": "Follows Godot GDScript best practices. Scene names use PascalCase, functions use snake_case."
+  },
+  "projectStructure": {
+    "sourceDirectory": "res://scripts/",
+    "testsDirectory": "res://tests/",
+    "examplesDirectory": "examples/",
+    "tutorialsDirectory": "docs/tutorials/",
+    "docsDirectory": "docs/",
+    "additionalDirectories": {
+      "res://scenes/": "Godot scene files",
+      "res://resources/": "Resource definitions (items, enemies, etc.)",
+      "res://assets/": "Graphics and audio"
+    }
+  },
+  "keyPatterns": [
+    "Scene composition",
+    "Signal system for event handling",
+    "Resource pooling for enemies",
+    "State machine for player controller",
+    "Observer pattern for inventory updates"
+  ],
+  "desiredTopics": [
+    "Entity spawning and pooling patterns",
+    "Scene composition best practices",
+    "Collision detection optimization",
+    "Signal communication between scenes",
+    "Performance optimization for 2D games"
+  ],
+  "learningLevels": ["Intermediate", "Advanced"],
+  "templateSource": "https://github.com/your-org/copilot-tutorial-agent-template",
+  "customNotes": "This project emphasizes performance optimization for mobile targets. Generated tutorials should include mobile-specific considerations."
+}
