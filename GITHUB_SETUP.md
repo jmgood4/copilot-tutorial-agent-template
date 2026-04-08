@@ -52,9 +52,9 @@ This is the key step that makes your repo a **template** others can use.
 ### Via GitHub Web Interface:
 
 1. **Go to your repository** → Settings (⚙️ icon, top-right)
-2. **Scroll to the bottom** of General settings
+2. **Look near the top** of the General settings tab
 3. **Check the box:** "Template repository"
-4. **Click Save changes**
+4. **It auto-saves** — no need to click Save
 
 ![Template Repository Checkbox](https://docs.github.com/assets/cb-25515/images/help/repository/template-repository-checkbox.png)
 
@@ -69,11 +69,13 @@ This is the key step that makes your repo a **template** others can use.
 
 ### Topics (Tags)
 
-Add topics to make your template discoverable:
+Add topics to make your template discoverable. As of 2026, GitHub has restructured topic discovery:
 
-1. **Go to Settings** → **General**
-2. **Scroll to "Repository topics"**
-3. **Add these topics:**
+**Note:** The old "Tags" tab is deprecated. Topics can now be added via:
+
+1. **Go to Settings** → Look for topic/keyword options in repository details
+2. **Or add them via the README** and let users discover through search
+3. **Recommended topics for discoverability:**
    - `copilot`
    - `vscode`
    - `tutorial`
@@ -81,6 +83,8 @@ Add topics to make your template discoverable:
    - `template`
    - `generator`
    - `learning-materials`
+
+If you find the topics interface, add these. Otherwise, the README visibility and search keywords are sufficient.
 
 ### README Best Practices
 
@@ -283,8 +287,8 @@ See [.github/AGENT_GENERATION.md](.github/AGENT_GENERATION.md) for the recommend
 - Consider packaging as a VS Code extension for easier discovery
 
 ---
-
-## Questions/Troubleshooting
+ near the top of General tab
+- Wait a few seconds and refresh the page
 
 **"Use this template" button isn't showing?**
 - Go to Settings → Check "Template repository" checkbox

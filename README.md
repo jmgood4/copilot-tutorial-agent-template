@@ -131,6 +131,19 @@ This template includes a **meta-agent** that can generate project-specific tutor
 
 Both approaches support the same tutorial generation capabilities. Choose based on your workflow.
 
+## What Makes These Tutorials Different
+
+The Tutorial Generator creates educational materials designed for genuine learning, not just documentation reference:
+
+- **Starts with the "why"** — Tutorials explain the motivation and real-world context before diving into code
+- **Theory meets practice** — Design principles and architectural reasoning are grounded in working examples
+- **Prevents common mistakes** — A dedicated section explains pitfalls and why they fail, building error-resistant understanding
+- **Hands-on practice exercises** — Each tutorial includes exercises with clear acceptance criteria to reinforce learning
+- **Structured progression** — Concepts build progressively to manage cognitive load and avoid overwhelming readers
+- **Integrated with your architecture** — Examples reference actual project systems and patterns, making learning immediately applicable
+
+This educational approach means tutorials serve both as a learning resource *and* as reliable reference documentation.
+
 ## Using the Agent
 
 ### Create Tutorials

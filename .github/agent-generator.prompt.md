@@ -75,6 +75,15 @@ Generate `.github/agents/tutorial-generator-custom.agent.md` based on the templa
 - **Constraints** — Use actual directory names from the project
 - **Approach** — Reference specific frameworks, patterns, and conventions found in the project
 - **Code examples** — Use the languages actually used in the project
+- **Pedagogical Framework** — Inherit the learning science principles from the template (flow state, cognitive load, error prevention)
+  - The generated agent should prioritize educational quality, not just information transfer
+  - Tutorials should default to sophisticated pedagogical structures (theory → concepts → code → practice)
+  - Include guidance on using domain-specific frameworks and analogies
+
+**IMPORTANT:** The customized agent should maintain all pedagogical principles from the template. This means:
+- User should NOT need to request "make it more educational" in follow-ups
+- Tutorials should default to including context, motivation, anti-patterns, and practice exercises
+- Factor in project-specific learning curves and architecture dependencies
 
 Example customizations:
 
